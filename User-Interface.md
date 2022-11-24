@@ -1,0 +1,1 @@
+Learning to use the Channel Feed Manager is as simple as "drag n' drop".
