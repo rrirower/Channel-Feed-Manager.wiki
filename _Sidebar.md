@@ -1,2 +1,3 @@
 Pages
 * [Channel Feed Manager](https://github.com/rrirower/Channel-Feed-Manager/wiki/Channel-Feed-Manager)
+* [System Requirements](https://github.com/rrirower/Channel-Feed-Manager/wiki/System-Requirements)
