@@ -1,0 +1,1 @@
+Your systems must meet the following minimum requirements to use the Channel Feed Manager.
