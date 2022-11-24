@@ -1,1 +1,0 @@
-## Your system must meet the following software requirements to run the Channel Feed Manager.
