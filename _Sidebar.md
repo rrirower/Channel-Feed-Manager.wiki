@@ -1,1 +1,0 @@
-* [Requirements] (https://github.com/rrirower/Channel-Feed-Manager/wiki/Software-Requirements)
