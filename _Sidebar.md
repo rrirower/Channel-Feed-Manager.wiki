@@ -3,3 +3,4 @@ Pages
 * [Introduction](https://github.com/rrirower/Channel-Feed-Manager/wiki/Introduction)
 * [System Requirements](https://github.com/rrirower/Channel-Feed-Manager/wiki/System-Requirements)
 * [User Interface](https://github.com/rrirower/Channel-Feed-Manager/wiki/User-Interface)
+* [Create new Channel](https://github.com/rrirower/Channel-Feed-Manager/wiki/New-Roku-Channel)
