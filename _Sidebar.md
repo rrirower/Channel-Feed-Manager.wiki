@@ -6,3 +6,4 @@ Pages
 * * [Create new Roku Channel](https://github.com/rrirower/Channel-Feed-Manager/wiki/New-Roku-Channel)
 * * [Roku Channel Feed Manager](https://github.com/rrirower/Channel-Feed-Manager/wiki/Roku-JSON-Channel-Manager)
 * [Channel categories](https://github.com/rrirower/Channel-Feed-Manager/wiki/Defining-channel-categories)
+* [Channel content attributes]
