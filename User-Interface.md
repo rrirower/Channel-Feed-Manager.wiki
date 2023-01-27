@@ -12,3 +12,10 @@ Use this action to create a new channel that targets the Amazon FireTV platform 
 
 ### Add to your feed library.
 With this action, you can import Roku or FireTV feed files into your channel library.
+
+
+***
+
+Click the Wiki button at the top to navigate to the program wiki.
+
+Once you've created a feed file, it will appear in your feed file library on the left above.  Double-click the mouse on an item in the list to update its contents.
