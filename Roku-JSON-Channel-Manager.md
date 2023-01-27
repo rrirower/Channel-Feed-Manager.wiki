@@ -22,3 +22,14 @@ Just above your channel contents, you'll find functions that allow you to sort y
 5. `Change category order` - You can change the order of your channel categories by using this option.
 6. `Validate the contents of this feed file` - Click this option to validate the contents of your feed file.  Syntax, logic and schema validation is performed.
 7. `Generate a search feed from this feed file` - This option will generate an associated search feed for your feed file.
+
+***
+
+## Channel context menu
+
+Click the right mouse button on an item in your channel to display the Channel context menu.  This menu contains additional options that you can use to maintain the contents of your channel.  The options (with associated keystrokes) are:
+
+* Copy selected items (Ctrl-C) - Makes a copy of the selected channel items.
+* Delete selected items (Del) - Remove the selected items from your channel.
+* Add selected items to Playlist (Ctrl-P) - Assign selected items to a playlist.
+
