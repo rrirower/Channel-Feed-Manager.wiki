@@ -5,3 +5,4 @@ Pages
 * [User Interface](https://github.com/rrirower/Channel-Feed-Manager/wiki/User-Interface)
 * * [Create new Roku Channel](https://github.com/rrirower/Channel-Feed-Manager/wiki/New-Roku-Channel)
 * * [Roku Channel Feed Manager](https://github.com/rrirower/Channel-Feed-Manager/wiki/Roku-JSON-Channel-Manager)
+* [Channel categories]
