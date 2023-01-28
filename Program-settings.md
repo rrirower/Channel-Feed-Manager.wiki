@@ -9,3 +9,8 @@ On this page, you can set a backup schedule for your feed file, and enable some 
 ![Setting tab2](https://user-images.githubusercontent.com/34550407/215276277-76bc9d14-96b7-4fc1-939b-21c3d355fa0d.PNG)
 
 Enable the `Use predefined ad breaks` switch to automatically insert ad breaks at the specified interval in your video content.
+
+## Urls
+![Setting tab3](https://user-images.githubusercontent.com/34550407/215278317-841ae288-04dc-42f6-801b-bcf74e317e06.PNG)
+
+This page is used to define default URL prefixes for your content.  Once defined, these prefixes will prefill the attribute fields where they are required.
