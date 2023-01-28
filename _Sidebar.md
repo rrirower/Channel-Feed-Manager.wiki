@@ -7,3 +7,4 @@ Pages
 * * [Roku Channel Feed Manager](https://github.com/rrirower/Channel-Feed-Manager/wiki/Roku-JSON-Channel-Manager)
 * [Channel categories](https://github.com/rrirower/Channel-Feed-Manager/wiki/Defining-channel-categories)
 * [Channel content attributes](https://github.com/rrirower/Channel-Feed-Manager/wiki/Channel-content-attributes)
+* [Program settings](https://github.com/rrirower/Channel-Feed-Manager/wiki/Program-settings)
