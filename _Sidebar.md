@@ -8,3 +8,4 @@ Pages
 * [Channel categories](https://github.com/rrirower/Channel-Feed-Manager/wiki/Defining-channel-categories)
 * [Channel content attributes](https://github.com/rrirower/Channel-Feed-Manager/wiki/Channel-content-attributes)
 * [Program settings](https://github.com/rrirower/Channel-Feed-Manager/wiki/Program-settings)
+* [Import external files](https://github.com/rrirower/Channel-Feed-Manager/wiki/Import-external-files)
