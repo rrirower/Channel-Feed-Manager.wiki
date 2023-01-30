@@ -1,0 +1,3 @@
+The Channel Feed Manager provides a mechanism to validate your feed files before submitting them to Roku for certification.  The validation process will not only examine the JSON or MRSS integrity of your feed file but, also search for logic errors.  Correcting errors before submitting to Roku saves time and avoids costly mistakes.
+
+To validate a feed file, click the `Tools` dropdown button and select the `Validate the contents of this feed file` option.  Your feed file will be examined.  If there are errors, you will be notified and promoted to view the results in the log file.
