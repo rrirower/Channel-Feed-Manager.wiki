@@ -7,7 +7,7 @@ Pages
 * * [Roku Channel Feed Manager](https://github.com/rrirower/Channel-Feed-Manager/wiki/Roku-JSON-Channel-Manager)
 * * [Create new FireTV channel](https://github.com/rrirower/Channel-Feed-Manager/wiki/Create-new-FireTV-feed)
 * * [Amazon Channel Feed Manager](https://github.com/rrirower/Channel-Feed-Manager/wiki/Amazon-Channel-feed-manager)
-* [Channel categories](https://github.com/rrirower/Channel-Feed-Manager/wiki/Defining-channel-categories)
+* [Roku channel categories](https://github.com/rrirower/Channel-Feed-Manager/wiki/Defining-channel-categories)
 * [Roku JSON Channel content attributes](https://github.com/rrirower/Channel-Feed-Manager/wiki/Roku-JSON-Channel-content-attributes)
 * [Roku MRSS Channel content attributes](https://github.com/rrirower/Channel-Feed-Manager/wiki/Roku-MRSS-Channel-content-attributes)
 * [Amazon MRSS Channel content attributes](https://github.com/rrirower/Channel-Feed-Manager/wiki/Amazon-MRSS-Channel-Content-attributes)
