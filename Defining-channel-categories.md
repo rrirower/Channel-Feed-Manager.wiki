@@ -13,5 +13,5 @@ Click the trash can button next to the category name to remove the category from
 
 ***
 
-**It is recommended that you define your first category after creating a new feed file.**
+**NOTE: It is recommended that you define your first category after creating a new feed file.**
 
