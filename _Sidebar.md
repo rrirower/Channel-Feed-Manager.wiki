@@ -8,7 +8,7 @@ Pages
 * * [Create new FireTV channel](https://github.com/rrirower/Channel-Feed-Manager/wiki/Create-new-FireTV-feed)
 * * [Amazon Channel Feed Manager](https://github.com/rrirower/Channel-Feed-Manager/wiki/Amazon-Channel-feed-manager)
 * [Channel categories](https://github.com/rrirower/Channel-Feed-Manager/wiki/Defining-channel-categories)
-* [Channel content attributes](https://github.com/rrirower/Channel-Feed-Manager/wiki/Channel-content-attributes)
+* [Roku JSON Channel content attributes](https://github.com/rrirower/Channel-Feed-Manager/wiki/Channel-content-attributes)
 * [Program settings](https://github.com/rrirower/Channel-Feed-Manager/wiki/Program-settings)
 * [Import external files](https://github.com/rrirower/Channel-Feed-Manager/wiki/Import-external-files)
 * [Export to another format](https://github.com/rrirower/Channel-Feed-Manager/wiki/Export-to-new-format)
