@@ -10,7 +10,7 @@ Pages
 * [Channel categories](https://github.com/rrirower/Channel-Feed-Manager/wiki/Defining-channel-categories)
 * [Roku JSON Channel content attributes](https://github.com/rrirower/Channel-Feed-Manager/wiki/Roku-JSON-Channel-content-attributes)
 * [Roku MRSS Channel content attributes](https://github.com/rrirower/Channel-Feed-Manager/wiki/Roku-MRSS-Channel-content-attributes)
-* [Amazon MRSS Channel content attributes](https://github.com/rrirower/Channel-Feed-Manager/wiki/Amazon-Channel-Content-attributes)
+* [Amazon MRSS Channel content attributes](https://github.com/rrirower/Channel-Feed-Manager/wiki/Amazon-MRSS-Channel-Content-attributes)
 * [Program settings](https://github.com/rrirower/Channel-Feed-Manager/wiki/Program-settings)
 * [Import external files](https://github.com/rrirower/Channel-Feed-Manager/wiki/Import-external-files)
 * [Export to another format](https://github.com/rrirower/Channel-Feed-Manager/wiki/Export-to-new-format)
