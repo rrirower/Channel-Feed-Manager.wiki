@@ -16,12 +16,12 @@ Optionally, you can double-click the first 6 objects above to create the associa
 Just above your channel contents, you'll find functions that allow you to sort your channel contents and filter them to make finding items easier.  The `Tools` drop-down button to the right contains the following options:
 
 1. `View the log file` - A log file records your interaction with the software should there be a problem.  You can view the contents of the log at any time.
-2. `Change program settings` - Use this option to change the way the software works.  More on this in the `Settings` help section.
-3. `Import from external source` - You can import external files into the software and convert them to the associated format.  More on this in the `Import` section.
-4. `Export to external format` - This option will save the currently loaded feed in a different format.  More on this in the `Export` section.
+2. `Change program settings` - Use this option to change the way the software works.  More on this in the [Settings](https://github.com/rrirower/Channel-Feed-Manager/wiki/Program-settings) section.
+3. `Import from external source` - You can import external files into the software and convert them to the associated format.  More on this in the [Import](https://github.com/rrirower/Channel-Feed-Manager/wiki/Import-external-files) section.
+4. `Export to external format` - This option will save the currently loaded feed in a different format.  More on this in the [Export](https://github.com/rrirower/Channel-Feed-Manager/wiki/Export-to-new-format) section.
 5. `Change category order` - You can change the order of your channel categories by using this option.
-6. `Validate the contents of this feed file` - Click this option to validate the contents of your feed file.  Syntax, logic and schema validation is performed.
-7. `Generate a search feed from this feed file` - This option will generate an associated search feed for your feed file.
+6. `Validate the contents of this feed file` - Click this option to [validate](https://github.com/rrirower/Channel-Feed-Manager/wiki/Validating-a-feed-file) the contents of your feed file.  Syntax, logic and schema validation is performed.
+7. `Generate a search feed from this feed file` - This option will generate an associated [search feed](https://github.com/rrirower/Channel-Feed-Manager/wiki/Generate-a-search-feed) for your feed file.
 
 ***
 
