@@ -2,8 +2,8 @@ Channel Feed Manager is a suite of tools for creating and managing your channel 
 
 **Benefits**
 * Manage multiple feed files in your feed library.
-* Create syntactically correct JSON output.
-* Minimal work flow to construct/manage a feed file.
+* Create syntactically correct JSON and MRSS output.
+* Minimal workflow to construct/manage a feed file.
 
 **Features**
 * All Roku feed types are supported.
