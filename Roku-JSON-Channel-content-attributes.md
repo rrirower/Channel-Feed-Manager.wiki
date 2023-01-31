@@ -1,5 +1,5 @@
 ![Attributes](https://user-images.githubusercontent.com/34550407/215192568-e08800a4-5f2f-4eb4-bf54-d4d64bdf0223.PNG)
-The channel contents attribute form is used to define the various attributes of your video content.  Each content type requires the use of certain attributes.  Therefore, not all of the above attributes may be required depending on the type of attribute you are defining.  Refer to the [Roku Direct Publisher Feed](https://developer.roku.com/docs/specs/direct-publisher-feed-specs/json-dp-spec.md#content-types) specification for more info on required content attributes.
+The channel contents attribute form is used to define the various attributes of your video content.  Each content type requires the use of certain attributes.  Therefore, not all of the above attributes may be required depending on the type of video content you are defining.  Refer to the [Roku Direct Publisher Feed](https://developer.roku.com/docs/specs/direct-publisher-feed-specs/json-dp-spec.md#content-types) specification for more info on required content attributes.
 
 ## Predefined ad breaks
 If you've enabled the `Use predefined ad breaks` switch in the [Program settings](https://github.com/rrirower/Channel-Feed-Manager/wiki/Program-settings), clicking the `Calculate adbreaks` button, will insert an ad break in your content at the requested interval.
