@@ -16,4 +16,4 @@ Pages
 * [Export to another format](https://github.com/rrirower/Channel-Feed-Manager/wiki/Export-to-new-format)
 * [Validate a feed file](https://github.com/rrirower/Channel-Feed-Manager/wiki/Validating-a-feed-file)
 * [Generate a search feed](https://github.com/rrirower/Channel-Feed-Manager/wiki/Generate-a-search-feed)
-* [API}(https://github.com/rrirower/Channel-Feed-Manager/wiki/API)
+* [API](https://github.com/rrirower/Channel-Feed-Manager/wiki/API)
