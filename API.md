@@ -1,1 +1,1 @@
-Channel Feed Manager exposes an API that you can leverage to write your own code.
+Channel Feed Manager exposes an API that you can leverage to write your own code.  Your code must support .NET 7.0 (ie. C#).
