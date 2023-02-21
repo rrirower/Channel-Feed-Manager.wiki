@@ -1,0 +1,1 @@
+Channel Feed Manager exposes an API that you can leverage to write your own code.
