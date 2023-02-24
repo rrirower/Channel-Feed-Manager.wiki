@@ -1,4 +1,4 @@
-Channel Feed Manager exposes an API that you can leverage to write your own code.  Your code must support .NET 7.0 (ie. C#) and follow these guidelines.
+Channel Feed Manager exposes an API that you can leverage to write your own code to interface with the Channel Feed Manager.  Your code must support .NET 7.0 (ie. C#) and follow these guidelines.  Please refer to the installed Class documentation for the sample files and the API usage. Please address all API questions/discussions in the [API discussion forum.](https://github.com/rrirower/Channel-Feed-Manager/discussions/categories/api-application-programing-interface)
 
 ### General
 
@@ -31,3 +31,7 @@ _protected override bool Export()_
 
 _protected override bool Cleanup()_  
 * This method is used to 'clean up' any resources that you may have allocated once the export process is complete.
+
+### Updaters
+
+A sample project (RokuJsonFeedUpdater) demonstrates how to perform block updates on your feed files.  The sample shows that you can write code to update multiple objects within your feed file.
