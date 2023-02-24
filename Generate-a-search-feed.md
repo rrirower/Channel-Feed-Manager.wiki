@@ -1,1 +1,1 @@
-To generate a Roku search feed, click the `Tools` dropdown button and select the `Generate a Search feed from this file` option.
+To generate a Roku search feed, click the `Tools` dropdown button and select the `Generate a Search feed from this file` option.  A search feed will be generated based on the contents of the currently loaded feed file.
