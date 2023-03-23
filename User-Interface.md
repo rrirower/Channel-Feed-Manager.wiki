@@ -1,6 +1,6 @@
 Use the Channel Feed Manager desktop shortcut to start the program.  You'll be presented with the following:
 
-![CFM Main](https://user-images.githubusercontent.com/34550407/214949783-160ec465-6c0e-4065-b613-78b4e1e6ecea.PNG)
+![Capture](https://user-images.githubusercontent.com/34550407/227325697-a5244fc9-35e2-4175-a6f9-eb6dbedd37af.PNG)
 
 On the left is your channel library.  It contains the feed files you have created or imported.  On the right are the three actions you can perform to get started.
 
