@@ -1,4 +1,4 @@
-Use the Channel Feed Manager desktop shortcut to start the program.  You'll be presented with the following:
+The install program creates a desktop folder that contains a suite of tools.  Use the _Channel Feed Manager_ shortcut to start the program.  You'll be presented with the following:
 
 ![Capture](https://user-images.githubusercontent.com/34550407/227325697-a5244fc9-35e2-4175-a6f9-eb6dbedd37af.PNG)
 
