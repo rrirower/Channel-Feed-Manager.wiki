@@ -1,5 +1,4 @@
-
-![Roku Mrss content](https://user-images.githubusercontent.com/34550407/215866442-18bffc24-a3cc-4036-a6e0-6b703eb516ec.PNG)
+![MrssattributesPNG](https://user-images.githubusercontent.com/34550407/229598774-da54db68-2c65-4c6a-9822-fbedf137909f.PNG)
 
 The channel contents attribute form is used to define the various attributes of your video content. Roku MRSS feed files support short-form videos only. Refer to [Roku MRSS Feed Specification](https://developer.roku.com/docs/specs/direct-publisher-feed-specs/mrss-dp-spec.md) for more info on required content attributes.
 
