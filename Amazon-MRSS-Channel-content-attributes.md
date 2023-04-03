@@ -1,4 +1,4 @@
-![Amazon content](https://user-images.githubusercontent.com/34550407/215863788-95a70b59-073a-4c8e-93db-826192996c95.PNG)
+![Rssattributes](https://user-images.githubusercontent.com/34550407/229599244-addfdc4f-3eec-4ed6-a904-9321054a37ba.PNG)
 
 The channel contents attribute form is used to define the various attributes of your video content. Amazon Creator feed files support short-form videos only.  Refer to [Amazon Creator](https://creator.amazon.com) for more info on required content attributes.
 
