@@ -6,7 +6,7 @@ The channel contents attribute form is used to define the various attributes of 
 If you've enabled the `Use predefined ad breaks` switch in the [Program settings](https://github.com/rrirower/Channel-Feed-Manager/wiki/Program-settings), clicking the `Calculate adbreaks` button, will insert an ad break in your content at the requested interval.
 
 ## Attribute context menu
-Click the context menu button next to each list tile, or, click the right mouse button on the various attribute lists above for more options.  A context menu with the following options will appear:
+Click the context menu button next to each list title, or, click the right mouse button on the various attribute lists above for more options.  A context menu with the following options will appear:
 
 * `Add a new item` - This option is used to add a new item to the specified list.  Default values are provided.  Double-click on a field of the new item to update its contents.
 * `Delete this item` - Remove the selected item from the list.
