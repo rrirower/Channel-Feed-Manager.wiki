@@ -34,7 +34,12 @@ The exporter's tab is used to define custom code that will utilize the Channel F
 
 Before using a custom exporter you've written, it must be registered with the Channel Feed Manager.  You'll need to provide a description and the path to the exporter dll file.  Then, click the `Register this exporter` button.  To remove an exporter, right-click the mouse on the Exporter in the list and select an option from the menu that displays.
 
+## Credits database
+![searchtab](https://user-images.githubusercontent.com/34550407/229902819-94007d8a-a794-41ca-af0d-1cc27c654ff1.PNG)
+
+The Credits tab is used to maintain a database of content Credits.  Right-click the mouse on the list and select the appropriate menu option to add, or, delete a Credit.
+
 ## Search feed
-![Setting tab6](https://user-images.githubusercontent.com/34550407/215570215-755fe45a-a266-4d4e-817c-643535021154.PNG)
+![Search](https://user-images.githubusercontent.com/34550407/229903559-cf675901-b2bc-42b4-9e56-9e1e719791d8.PNG)
 
 The search feed tab provides a way to specify values that are required in a search feed, but, may not be available in your channel feed.  Right-click the mouse on the list and select the appropriate menu option to add, or, delete a value.  Please refer to the Roku [Search feed spec](https://developer.roku.com/docs/specs/search/search-feed.md) for more information.
