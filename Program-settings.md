@@ -40,6 +40,6 @@ Before using a custom exporter you've written, it must be registered with the Ch
 The Credits tab is used to maintain a database of content Credits.  Right-click the mouse on the list and select the appropriate menu option to add, or, delete a Credit.
 
 ## Search feed
-![Search](https://user-images.githubusercontent.com/34550407/229903559-cf675901-b2bc-42b4-9e56-9e1e719791d8.PNG)
+![Searchtab](https://user-images.githubusercontent.com/34550407/230477179-30ae16b6-1e98-4401-9902-4e8530a24291.PNG)
 
 The search feed tab provides a way to specify values that are required in a search feed, but, may not be available in your channel feed.  Right-click the mouse on the list and select the appropriate menu option to add, or, delete a value.  Please refer to the Roku [Search feed spec](https://developer.roku.com/docs/specs/search/search-feed.md) for more information.
