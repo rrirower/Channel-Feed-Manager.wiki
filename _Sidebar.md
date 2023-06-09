@@ -13,6 +13,7 @@ Pages
 * [Amazon MRSS Channel content attributes](https://github.com/rrirower/Channel-Feed-Manager/wiki/Amazon-MRSS-Channel-Content-attributes)
 * [How to create a Series with Episodes](https://github.com/rrirower/Channel-Feed-Manager/wiki/How-to:-Create-a-Series-with-Episodes)
 * [How to create a Series with Seasons and Episodes](https://github.com/rrirower/Channel-Feed-Manager/wiki/How-to:-Create-a-Series-with-Seasons-and-Episodes)
+* [Create a new Series with the Series wizard](https://github.com/rrirower/Channel-Feed-Manager/wiki/Create-a-new-Series-with-the-Series-wizard)
 * [Program settings](https://github.com/rrirower/Channel-Feed-Manager/wiki/Program-settings)
 * [Import external files](https://github.com/rrirower/Channel-Feed-Manager/wiki/Import-external-files)
 * [Export to another format](https://github.com/rrirower/Channel-Feed-Manager/wiki/Export-to-new-format)
