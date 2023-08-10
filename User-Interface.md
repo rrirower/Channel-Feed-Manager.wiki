@@ -2,7 +2,8 @@ The install program creates a desktop folder that contains a suite of tools.  Us
 
 ![Capture](https://user-images.githubusercontent.com/34550407/227325697-a5244fc9-35e2-4175-a6f9-eb6dbedd37af.PNG)
 
-On the left is your channel library.  It contains the feed files you have created or imported.  On the right are the three actions you can perform to get started.
+On the left is your channel library.  It contains the feed files you have created or imported.  On the right are the three actions you can perform to get started.  
+Click on a column header in the feed file list to sort its contents.
 
 ### Create a new Roku channel.
 Use this action to create a new channel that targets the Roku platform using a JSON or MRSS feed file format.
