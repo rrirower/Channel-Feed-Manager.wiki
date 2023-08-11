@@ -1,7 +1,9 @@
 ![RFM main](https://user-images.githubusercontent.com/34550407/215180194-44761c32-facb-483f-90bd-e2621c7b5467.PNG)
 
 ***
-The Roku JSON Feed Manager will display after creating a new feed file, or, double-clicking on a _JSON_ feed file in your feed file library.  To add new channel items to your channel, click on an object in the toolbox on the left and drag and drop it on the channel to the right.  The order of the objects in the toolbox is:
+The Roku JSON Feed Manager will display after creating a new feed file, or, double-clicking on a _JSON_ feed file in your feed file library.  To add new channel items to your channel, click on an object in the toolbox on the left and drag and drop it on the channel to the right.  To add more than one channel item, hold the left Ctrl key while dragging the item from the toolbox.
+
+The order of the objects in the toolbox is:
 
 1. `Categories` - use this object to create a new channel category.  It is recommended that you create a category in a new feed file before adding other objects.
 2. `Movies` - Drag to create a Movie object.
