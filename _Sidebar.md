@@ -20,3 +20,4 @@ Pages
 * [Validate a feed file](https://github.com/rrirower/Channel-Feed-Manager/wiki/Validating-a-feed-file)
 * [Generate a search feed](https://github.com/rrirower/Channel-Feed-Manager/wiki/Generate-a-search-feed)
 * [API (Application Programming Interface)](https://github.com/rrirower/Channel-Feed-Manager/wiki/API-(Application-Programming-Interface))
+* [Channel Orphan Cleaner](https://github.com/rrirower/Channel-Feed-Manager/wiki/Channel-Orphan-Cleaner)
