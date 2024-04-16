@@ -1,4 +1,6 @@
-![Series](https://user-images.githubusercontent.com/34550407/229904350-8437846c-ef28-40e7-9cb3-ff58c35b4a39.PNG)
+
+![Series content](https://github.com/rrirower/Channel-Feed-Manager/assets/34550407/5c63b077-0c72-4ed9-abeb-4634d9450f79)
+
 
 After dragging a _Series_ object from the toolbox, you see the above form.  You must first select a "_design option_" that specifies what type of Series you'd like to create.  You may define a 'Series with Episodes only', or, a 'Series with Seasons and Episodes'.  After selecting an option, the _Episodes_ tab will be added.
 
