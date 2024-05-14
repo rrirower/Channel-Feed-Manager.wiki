@@ -1,5 +1,6 @@
 
-![Json content attributes](https://github.com/rrirower/Channel-Feed-Manager/assets/34550407/dacc5468-ab9d-4441-960f-f640b141752f)
+![Rating Capture](https://github.com/rrirower/Channel-Feed-Manager/assets/34550407/7afb69ec-bdc3-4469-8e8e-3b54486638c6)
+
 
 
 The channel contents attribute form is used to define the various attributes of your video content.  Each content type requires the use of certain attributes.  Therefore, not all of the above attributes may be required depending on the type of video content you are defining.  Refer to the [Roku Direct Publisher Feed](https://developer.roku.com/docs/specs/direct-publisher-feed-specs/json-dp-spec.md#content-types) specification for more info on required content attributes.
