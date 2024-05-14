@@ -1,4 +1,6 @@
-![Seasons](https://user-images.githubusercontent.com/34550407/229908719-5aa1e772-cdf9-4fc7-a946-957d29505612.PNG)
+
+![Rating Series Capture](https://github.com/rrirower/Channel-Feed-Manager/assets/34550407/651a86b1-b343-416c-bd4d-2e95cd402e88)
+
 
 Select the design option to _Design a Series with Seasons and Episodes_.  Fill in all required Series fields.  Now, click on the Episodes tab to add Seasons with Episodes.
 
