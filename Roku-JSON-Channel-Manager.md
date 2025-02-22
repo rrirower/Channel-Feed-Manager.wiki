@@ -1,4 +1,6 @@
-![RFM main](https://user-images.githubusercontent.com/34550407/215180194-44761c32-facb-483f-90bd-e2621c7b5467.PNG)
+
+![Screenshot 2025-02-22 103704](https://github.com/user-attachments/assets/42270299-3267-41b7-a754-bc66ede57c8e)
+
 
 ***
 The Roku JSON Feed Manager will display after creating a new feed file, or, double-clicking on a _JSON_ feed file in your feed file library.  To add new channel items to your channel, click on an object in the toolbox on the left and drag and drop it on the channel to the right.  To add more than one channel item, hold the left Ctrl key while dragging the item from the toolbox.
@@ -11,7 +13,8 @@ The order of the objects in the toolbox is:
 4. `Series` - Drag this object to create a Series of Episodes, or, a Series of Seasons with Episodes.
 5. `Short-Form Videos` - Short-form videos are created by dragging this object.
 6. `TV Specials` - Drag this object to create a TV special.
-7. `Trash can` - Drag an object from your channel to the trash can to remove it from your channel.
+7. `Audio only` - Drag this object to create Audio only content.
+8. `Trash can` - Drag an object from your channel to the trash can to remove it from your channel.
 
 Optionally, you can double-click the first 6 objects above to create the associated item.  Click the `Save my channel` button to save any changes you've made to your channel.
 
